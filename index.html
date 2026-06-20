@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Ticket Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+   
+  <header>
+    <div class="logo">🎟️ TicketHub</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Book Your Tickets Easily</h1>
+    <p>Movies, Concerts, Sports — all in one place!</p>
+    <a href="#events" class="cta-btn">Browse Events</a>
+  </section>
+
+  <!-- Event Listing -->
+  <section id="events" class="events">
+    <h2>Upcoming Events</h2>
+    <div class="event-grid">
+      <div class="event-card">
+        <img src="concert.png" alt="Movie Event">
+        <h3>Movie Night</h3>
+        <p>📅 25 June 2026 | 📍 City Cinema</p>
+        <button class="book-btn">View Details</button>
+        <div class="details hidden">
+          <p>Time: 7:00 PM</p>
+          <p>Price: ₹250</p>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <img src="concert.png" alt="Concert Event">
+        <h3>Rock Concert</h3>
+        <p>📅 28 June 2026 | 📍 Stadium Arena</p>
+        <button class="book-btn">View Details</button>
+        <div class="details hidden">
+          <p>Time: 8:30 PM</p>
+          <p>Price: ₹500</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section id="booking" class="booking">
+    <h2>Book Your Ticket</h2>
+    <form id="bookingForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <select id="event" required>
+        <option value="">Select Event</option>
+        <option value="Movie Night">Movie Night</option>
+        <option value="Rock Concert">Rock Concert</option>
+      </select>
+      <input type="number" id="tickets" min="1" placeholder="Number of Tickets" required>
+      <button type="submit" class="cta-btn">Confirm Booking</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p>📧 info@sysslan.com | ☎ +91-1234567890</p>
+    <p>&copy; 2026 TicketHub. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
